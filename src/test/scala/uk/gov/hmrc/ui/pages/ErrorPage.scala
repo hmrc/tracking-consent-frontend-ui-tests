@@ -21,7 +21,7 @@ import uk.gov.hmrc.configuration.TestEnvironment
 
 object ErrorPage extends BasePage {
   val url: String                     = TestEnvironment.url("tracking-consent-frontend") + "/test-only/non-existent-page"
-  val title: String                   = "This page can’t be found"
+  val title: String                   = "Page not found"
   val acceptAdditionalCookies: String = "Accept additional cookies"
   val setCookiePreferences: String    = "View cookie preferences"
 
